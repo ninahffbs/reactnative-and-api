@@ -1,5 +1,7 @@
 import { View, Text } from 'react-native'
 import { styles } from './style'
+import CardView from '../../components/CardView'
+
 export default function GarageScreen(){
     return(
         <View style={styles.container}>
@@ -8,6 +10,7 @@ export default function GarageScreen(){
                 <View style={[styles.triangleCorner, styles.topRight]}></View>
                 <View style={[styles.triangleCorner, styles.bottomLeft]}></View>
                 <View style={[styles.triangleCorner, styles.bottomRight]}></View>
+                <CardView></CardView>
             </View>
             <Text>hello world</Text>
         </View>

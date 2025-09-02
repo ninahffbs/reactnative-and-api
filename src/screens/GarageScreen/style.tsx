@@ -13,7 +13,7 @@ export const styles = StyleSheet.create({
         borderWidth: 2,
         position: 'relative',
         width: 350,
-        height: '90%',
+        height: '85%',
         overflow: 'hidden',
         borderRadius: 10
     },
